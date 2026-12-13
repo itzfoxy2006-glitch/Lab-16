@@ -1,0 +1,16 @@
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\bin\Debug\net9.0\DependencyInjectionDP.exe
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\bin\Debug\net9.0\DependencyInjectionDP.deps.json
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\bin\Debug\net9.0\DependencyInjectionDP.runtimeconfig.json
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\bin\Debug\net9.0\DependencyInjectionDP.runtimeconfig.dev.json
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\bin\Debug\net9.0\DependencyInjectionDP.dll
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\bin\Debug\net9.0\DependencyInjectionDP.pdb
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\obj\Debug\net9.0\DependencyInjectionDP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\obj\Debug\net9.0\DependencyInjectionDP.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\obj\Debug\net9.0\DependencyInjectionDP.AssemblyInfo.cs
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\obj\Debug\net9.0\DependencyInjectionDP.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\obj\Debug\net9.0\DependencyInjectionDP.dll
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\obj\Debug\net9.0\refint\DependencyInjectionDP.dll
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\obj\Debug\net9.0\DependencyInjectionDP.pdb
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\obj\Debug\net9.0\DependencyInjectionDP.genruntimeconfig.cache
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\obj\Debug\net9.0\ref\DependencyInjectionDP.dll
+C:\Users\USER\source\repos\DependencyInjectionDP\DependencyInjectionDP\obj\Debug\net9.0\Dependen.3035FFDE.Up2Date
